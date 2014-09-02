@@ -20,5 +20,4 @@ harud Documentation
     9.  [Image](API: Image "wikilink")
 
 9.  [Examples](Examples "wikilink")
-10. [Bindings for other programming languages](Bindings "wikilink")
-11. [Useful links](Links "wikilink")
+10. [Useful links](Links "wikilink")
