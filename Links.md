@@ -10,7 +10,6 @@ Programming resources
 - [zlib Home Site] (http://www.zlib.net/)
 - [libpng.org] (http://www.libpng.org/)
 - [True Type Font to Postscript Type 1 Converter] (http://ttf2pt1.sourceforge.net/)
-- [CMake - Cross Platform Make](http://www.cmake.org/)
 
 Font Resources
 ==============
