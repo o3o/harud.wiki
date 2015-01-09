@@ -21,8 +21,7 @@ void main() {
    page.setFontAndSize(helvetica, 60);   /// Set the current font and size for the page
 
    page.beginText(); /// Begin text mode
-     
-   page.showText("Hello World cul"); /// Print text to the page
+   page.showText("Hello World"); /// Print text to the page
    page.endText(); /// End text mode
 
    pdf.saveToFile("./hello.pdf"); /// Write to disk
@@ -37,15 +36,17 @@ import harud.c; // for getErrorDescription
 
 ## Initialize document object
 It creates a new document object and set a user-defined error function ("errorCallback" here):
+
 ```
-   Doc pdf = new Doc(&errorCallback);
+Doc pdf = new Doc(&errorCallback);
 ```
-When somethings go wrong an `errorCallback` was called. 
+When somethings go wrong `errorCallback` function it's called. 
 
 
 ## Set document object attributes
 
 We can also set compression, encryption, page mode, and password if necessary.
+
 ```
 // set compression mode
 pdf.compressionMode = CompressionMode.all;
@@ -55,45 +56,50 @@ pdf.pageMode = PageMode.useOutline;
 pdf.setPassword("owner", "user");
 ```
 
-Create new page
-===============
+## Add new page
 
 Call method `addPage()` to add a page to the document. The `Page` object returned is used in later operations on the page.
 
 ```
-   Page page1 = pdf.addPage();
+Page page = pdf.addPage(); 
 ```
 
 To insert a new page before an existing page, call `insertPage()`. For example, to insert "page0" before "page1":
 ```
-Page page0 = pdf.insertPage(page1);
+Page page0 = pdf.insertPage(page);
 ```
 
 ## Set page attributes
 
-Set otherrattributes of the page object if necessary :
+If necessary set other attributes of the page object:
 
 ```
-page0.setSize(PageSize.B5, PageDirection.landscape);
+page.setSize(PageSize.B5, PageDirection.landscape);
 ```
 
-Page description
-================
+## Place text on page
 
-Perform drawing operations. Place text on the page. For details, please refer to "Graphics" chapter.
+Before inserting text, you must set the correct graphic mode
 
-Save document to file or memory stream
-======================================
+```
+page.beginText(); /// Begin text mode
+page.showText("Hello World"); /// Print text to the page
+page.endText(); /// End text mode
+```
+
+
+## Save document to file or memory stream
 
 `saveToFile()` saves a document to a file.
+
 ```
 pdf.saveToFile("./test.pdf"); 
 
 ```
 
+## Handling exception
 
-
-In a more _D-way_ we can use a `try-catch` block:
+In a more _D-way_ we can use a `try-catch` block to handle exceptions:
 
 ```
 import std.stdio;
@@ -109,7 +115,9 @@ void main() {
    }
 }
 ```
-When somethings go wrong an `HarudException` was thown. will print:
+
+When somethings go wrong an `HarudException` was thown and it will print:
+
 ```
 exp:Page invalid size num:4180
 ```

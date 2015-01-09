@@ -2,9 +2,8 @@ harud Documentation
 =====================
 
 1.  [Installation instructions](Installation "wikilink")
-2.  [Using the library](Usage examples "wikilink")
-3.  [Internal handles](Internal structures "wikilink")
-4.  [Error handling](Error handling "wikilink")
+2.  [Minimal example](Usage examples "wikilink")
+2.  [Using on Windows](Include library on windows project "wikilink")
 5.  [Graphics](Graphics "wikilink")
 6.  [Fonts](Fonts "wikilink")
 7.  [Encodings](Encodings "wikilink")
