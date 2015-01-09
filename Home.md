@@ -2,8 +2,8 @@ harud Documentation
 =====================
 
 1.  [Installation instructions](Installation "wikilink")
-2.  [Minimal example](Usage examples "wikilink")
-2.  [Using on Windows](Include library on windows project "wikilink")
+2.  [Minimal example](Minimal-example "wikilink")
+2.  [Using on Windows](https://github.com/o3o/harud/wiki/Using-on-Windows)
 5.  [Graphics](Graphics "wikilink")
 6.  [Fonts](Fonts "wikilink")
 7.  [Encodings](Encodings "wikilink")
