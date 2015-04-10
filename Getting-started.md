@@ -1,6 +1,7 @@
 # Getting started 
 Welcome to harud.
-harud is a   binding and high-level wrapper `D programming language <http://dlang.org>`for the
+
+harud is a binding and high-level wrapper in [D programming language](http://dlang.org>) for the
 [libharu](https://github.com/libharu/libharu) (library for generating 
 PDF).
 
@@ -33,21 +34,18 @@ With make:
 ```
 make
 ```
-with dub:
 
+with dub:
 ```
 dub build
 ```
 
-
 # Compiling examples
 
 
-# Compiling in Linux
+## Compiling in Linux
 ```
 make 
 ```
 
-# Compiling in Windows
-
-
+## Compiling in Windows
