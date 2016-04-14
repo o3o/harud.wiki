@@ -1,3 +1,4 @@
+# Minimal example
 Let's start with the classic example (see [hello](https://github.com/o3o/harud/blob/master/examples/hello/app.d)): 
 
 ```
