@@ -5,7 +5,7 @@ Let's start with the classic example (see [hello](https://github.com/o3o/harud/b
 import std.stdio;
 
 import harud;
-import harud.c;
+import harud.c; // for getErrorDescription
 
 void main() {
    void  errorCallback(uint error_number, uint detail_number) {
