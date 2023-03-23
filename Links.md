@@ -5,18 +5,18 @@ Programming resources
 - [Font technical notes (Adobe Systems Inc.)](http://partners.adobe.com/public/developer/font/index.html)
 - [Character Sets and Encodings (Adobe Systems Inc.)](http://partners.adobe.com/public/developer/opentype/index_char_sets.html)
 - [True Type Font Format Microsoft Corporation](http://www.microsoft.com/typography/otspec/)
-- [Unicode Character Database (Unicode Home Page)] (http://www.unicode.org/ucd/)
+- [Unicode Character Database (Unicode Home Page)](http://www.unicode.org/ucd/)
 - [The Programmer's File Format Collection](http://www.wotsit.org/)
-- [zlib Home Site] (http://www.zlib.net/)
-- [libpng.org] (http://www.libpng.org/)
-- [True Type Font to Postscript Type 1 Converter] (http://ttf2pt1.sourceforge.net/)
+- [zlib Home Site](http://www.zlib.net/)
+- [libpng.org](http://www.libpng.org/)
+- [True Type Font to Postscript Type 1 Converter](http://ttf2pt1.sourceforge.net/)
 
 Font Resources
 ==============
 
-- [Cheapskatefonts.com "Penguin Attack" font written by Dustin Norlander] (http://www.dustismo.com/)
-- ["Konatu" Font (Japanese TrueType font) written by mitiya masuda] (http://www.masuseki.com/index.php?u=be/)
-- [Ghostscript 6.0 fonts] (http://sourceforge.net/projects/gs-fonts/)
-- [Type1 KOI8-R font set] (ftp://ftp.kapella.gpi.ru/pub/cyrillic/psfonts/)
-- [CM-Super font package] (http://www.ctan.org/tex-archive/fonts/ps-type1/cm-super/)
-- [Caslon style, ISO 8859 series fonts] (http://bibliofile.mc.duke.edu/gww/fonts/ISO8859.html)
+- [Cheapskatefonts.com "Penguin Attack" font written by Dustin Norlander](http://www.dustismo.com/)
+- ["Konatu" Font (Japanese TrueType font) written by mitiya masuda](http://www.masuseki.com/index.php?u=be/)
+- [Ghostscript 6.0 fonts](http://sourceforge.net/projects/gs-fonts/)
+- [Type1 KOI8-R font set](ftp://ftp.kapella.gpi.ru/pub/cyrillic/psfonts/)
+- [CM-Super font package](http://www.ctan.org/tex-archive/fonts/ps-type1/cm-super/)
+- [Caslon style, ISO 8859 series fonts](http://bibliofile.mc.duke.edu/gww/fonts/ISO8859.html)
