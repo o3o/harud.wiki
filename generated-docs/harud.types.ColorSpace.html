@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <title>ColorSpace (harud.types.ColorSpace)</title>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1" name="viewport" />
+        <link href="style.css" rel="stylesheet" />
+        <script src="script.js" type="text/javascript"></script>
+
+	
+	<link href="search-results.html" rel="prefetch" />
+</head>
+<body>
+	<div id="page-header">
+		<div id="logotype">
+		<span>Documentation</span>
+		<nav>
+			<a href="http://dlang.org/">Dlang.org</a>
+		</nav>
+		</div>
+
+		<form action="search-docs.html" id="search">
+			<input name="searchTerm" placeholder="Find a symbol name..." type="search" />
+			<input type="submit" value="Go" />
+		</form>
+	</div>
+	<div id="page-body">
+		<div id="page-content">
+		<h1>ColorSpace</h1><div class="breadcrumbs"><a class="breadcrumb" href="harud.html">harud</a> <a class="breadcrumb" href="harud.types.html">types</a> </div><div><div class="documentation-comment synopsis"><div><p>The color space of the image.</p></div></div></div><div class="annotated-prototype"></div><h2 id="values">Values</h2><table class="enum-members"><tr><th>Value</th><th>Meaning</th></tr><tr class="enum-member" id="deviceGray"><td><a class="enum-member-name" href="#deviceGray">deviceGray</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0</span></tt></span><div class="enum-attributes"></div></td><td><div><p>8 bit gray scale image.<br />
+The gray scale describes each pixel with one byte. <br />
+For each byte, 0X00 is maximum dark, 0XFF maximum light. The size of the
+image data is (width * height) bytes.<br />
+The sequence of bytes for an 8-pixel 8-bit image with 2 rows and 4 columns would be:</p><pre class="d_code highlighted"><span class="num">1</span>   <span class="num">2</span>   <span class="num">3</span>   <span class="num">4</span>
+<span class="num">5</span>   <span class="num">6</span>   <span class="num">7</span>   <span class="num">8</span></pre></div></td></tr><tr class="enum-member" id="deviceRGB"><td><a class="enum-member-name" href="#deviceRGB">deviceRGB</a><div class="enum-attributes"></div></td><td><div><p>The RGB color model is an additive color model in which red, green, and
+blue light are added together in various ways to reproduce a broad array
+of colors. <br />
+The 24 bit RGB color image describes each pixel with three bytes (Red,
+Green, Blue). <br />
+For each byte, 0X00 is maximum dark, 0XFF maximum light. The size of the image data is (width * height * 3) bytes.
+The sequence of bytes for an 8-pixel 24-bit image with 2 rows and 4 columns would be:</p><pre class="d_code highlighted"><span class="num">1</span><span class="hid">R</span> <span class="num">1</span><span class="hid">G</span> <span class="num">1</span><span class="hid">B</span>  <span class="num">2</span><span class="hid">R</span> <span class="num">2</span><span class="hid">G</span> <span class="num">2</span><span class="hid">B</span>  <span class="num">3</span><span class="hid">R</span> <span class="num">3</span><span class="hid">G</span> <span class="num">3</span><span class="hid">B</span>  <span class="num">4</span><span class="hid">R</span> <span class="num">4</span><span class="hid">G</span> <span class="num">4</span><span class="hid">B</span>
+<span class="num">5</span><span class="hid">R</span> <span class="num">5</span><span class="hid">G</span> <span class="num">5</span><span class="hid">B</span>  <span class="num">6</span><span class="hid">R</span> <span class="num">6</span><span class="hid">G</span> <span class="num">6</span><span class="hid">B</span>  <span class="num">7</span><span class="hid">R</span> <span class="num">7</span><span class="hid">G</span> <span class="num">7</span><span class="hid">B</span>  <span class="num">8</span><span class="hid">R</span> <span class="num">8</span><span class="hid">G</span> <span class="num">8</span><span class="hid">B</span></pre></div></td></tr><tr class="enum-member" id="deviceCMYK"><td><a class="enum-member-name" href="#deviceCMYK">deviceCMYK</a><div class="enum-attributes"></div></td><td><div><p>The CMYK color model (process color, four color) is a subtractive color
+model, used in color printing, and is also used to describe the printing
+process itself. <br />
+The 32 bit CMYK color image describes each pixel with four bytes (Cyan,
+Magenta, Yellow, Black). <br />
+The size of the image data is (width * height * 4) bytes. For each byte,
+0X00 is maximum dark, 0XFF maximum light.<br />
+The sequence of bytes for an 8-pixel 32-bit image with 2 rows and 4 columns would be:</p><pre class="d_code highlighted"><span class="num">1</span><span class="hid">C</span> <span class="num">1</span><span class="hid">M</span> <span class="num">1</span><span class="hid">Y</span> <span class="num">1</span><span class="hid">K</span>  <span class="num">2</span><span class="hid">C</span> <span class="num">2</span><span class="hid">M</span> <span class="num">2</span><span class="hid">Y</span> <span class="num">2</span><span class="hid">K</span>  <span class="num">3</span><span class="hid">C</span> <span class="num">3</span><span class="hid">M</span> <span class="num">3</span><span class="hid">Y</span> <span class="num">3</span><span class="hid">K</span>  <span class="num">4</span><span class="hid">C</span> <span class="num">4</span><span class="hid">M</span> <span class="num">4</span><span class="hid">Y</span> <span class="num">4</span><span class="hid">K</span>
+<span class="num">5</span><span class="hid">C</span> <span class="num">5</span><span class="hid">M</span> <span class="num">5</span><span class="hid">Y</span> <span class="num">5</span><span class="hid">K</span>  <span class="num">6</span><span class="hid">C</span> <span class="num">6</span><span class="hid">M</span> <span class="num">6</span><span class="hid">Y</span> <span class="num">6</span><span class="hid">K</span>  <span class="num">7</span><span class="hid">C</span> <span class="num">7</span><span class="hid">M</span> <span class="num">7</span><span class="hid">Y</span> <span class="num">7</span><span class="hid">K</span>  <span class="num">8</span><span class="hid">C</span> <span class="num">8</span><span class="hid">M</span> <span class="num">8</span><span class="hid">Y</span> <span class="num">8</span><span class="hid">K</span></pre></div></td></tr><tr class="enum-member" id="calGray"><td><a class="enum-member-name" href="#calGray">calGray</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="calRGB"><td><a class="enum-member-name" href="#calRGB">calRGB</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="lab"><td><a class="enum-member-name" href="#lab">lab</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="iccBased"><td><a class="enum-member-name" href="#iccBased">iccBased</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="separation"><td><a class="enum-member-name" href="#separation">separation</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="deviceN"><td><a class="enum-member-name" href="#deviceN">deviceN</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="indexed"><td><a class="enum-member-name" href="#indexed">indexed</a><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="pattern"><td><a class="enum-member-name" href="#pattern">pattern</a><div class="enum-attributes"></div></td><td><div></div></td></tr></table><div></div></div>
+		<div id="page-nav"><a class="parent" href="harud.html">harud</a> <a class="parent" href="harud.types.html">types</a> 
+		<span class="type-separator">aliases</span><ul><li><a class="alias" href="harud.types.HPDF_CID.html">HPDF_CID</a></li><li><a class="alias" href="harud.types.HPDF_STATUS.html">HPDF_STATUS</a></li></ul><span class="type-separator">enums</span><ul><li><a class="enum current" href="harud.types.ColorSpace.html">ColorSpace</a></li><li><a class="enum" href="harud.types.CompressionMode.html">CompressionMode</a></li><li><a class="enum" href="harud.types.GMode.html">GMode</a></li><li><a class="enum" href="harud.types.HaruByteType.html">HaruByteType</a></li><li><a class="enum" href="harud.types.HaruEncryptMode.html">HaruEncryptMode</a></li><li><a class="enum" href="harud.types.HaruInfoType.html">HaruInfoType</a></li><li><a class="enum" href="harud.types.HaruLineCap.html">HaruLineCap</a></li><li><a class="enum" href="harud.types.HaruLineJoin.html">HaruLineJoin</a></li><li><a class="enum" href="harud.types.HaruPermission.html">HaruPermission</a></li><li><a class="enum" href="harud.types.HaruTextAlignment.html">HaruTextAlignment</a></li><li><a class="enum" href="harud.types.HaruTextRenderingMode.html">HaruTextRenderingMode</a></li><li><a class="enum" href="harud.types.HaruTransitionStyle.html">HaruTransitionStyle</a></li><li><a class="enum" href="harud.types.HaruWritingMode.html">HaruWritingMode</a></li><li><a class="enum" href="harud.types.PageLayout.html">PageLayout</a></li><li><a class="enum" href="harud.types.PageMode.html">PageMode</a></li></ul><span class="type-separator">structs</span><ul><li><a class="struct" href="harud.types.HaruDate.html">HaruDate</a></li><li><a class="struct" href="harud.types.Point.html">Point</a></li><li><a class="struct" href="harud.types.Rect.html">Rect</a></li><li><a class="struct" href="harud.types.TextWidth.html">TextWidth</a></li><li><a class="struct" href="harud.types.TransMatrix.html">TransMatrix</a></li></ul></div>
+	</div>
+	<div id="page-footer">Page generated by <a href="https://github.com/adamdruppe/adrdox">adrdox</a></div>
+</body>
+</html>

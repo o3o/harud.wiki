@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <title>GMode (harud.types.GMode)</title>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1" name="viewport" />
+        <link href="style.css" rel="stylesheet" />
+        <script src="script.js" type="text/javascript"></script>
+
+	
+	<link href="search-results.html" rel="prefetch" />
+</head>
+<body>
+	<div id="page-header">
+		<div id="logotype">
+		<span>Documentation</span>
+		<nav>
+			<a href="http://dlang.org/">Dlang.org</a>
+		</nav>
+		</div>
+
+		<form action="search-docs.html" id="search">
+			<input name="searchTerm" placeholder="Find a symbol name..." type="search" />
+			<input type="submit" value="Go" />
+		</form>
+	</div>
+	<div id="page-body">
+		<div id="page-content">
+		<h1>GMode</h1><div class="breadcrumbs"><a class="breadcrumb" href="harud.html">harud</a> <a class="breadcrumb" href="harud.types.html">types</a> </div><div><div class="documentation-comment synopsis"><div><p>Graphics mode</p><p>Each page object maintains a flag named &quot;graphics mode&quot;.
+The graphics mode corresponds to the graphics-object of the PDF specification.
+The graphics mode is changed by invoking particular functions.
+The functions that can be invoked are decided by the value of the graphics mode.</p></div></div></div><div class="annotated-prototype"></div><h2 id="values">Values</h2><table class="enum-members"><tr><th>Value</th><th>Meaning</th></tr><tr class="enum-member" id="unknown"><td><a class="enum-member-name" href="#unknown">unknown</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0</span></tt></span><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="pageDescription"><td><a class="enum-member-name" href="#pageDescription">pageDescription</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0001</span></tt></span><div class="enum-attributes"></div></td><td><div><p>Allowed operators:</p><ul><li>General graphic state</li><li>Special graphic state</li><li>Color</li><li>Text state</li></ul></div></td></tr><tr class="enum-member" id="pathObject"><td><a class="enum-member-name" href="#pathObject">pathObject</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0002</span></tt></span><div class="enum-attributes"></div></td><td><div><p>Allowed operators:</p><ul><li>Path construction</li></ul></div></td></tr><tr class="enum-member" id="textObject"><td><a class="enum-member-name" href="#textObject">textObject</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0004</span></tt></span><div class="enum-attributes"></div></td><td><div><p>Allowed operators:</p><ul><li>Graphic state</li><li>Color</li><li>Text state</li><li>Text-shadowing</li><li>Text-positioning</li></ul></div></td></tr><tr class="enum-member" id="clippingPath"><td><a class="enum-member-name" href="#clippingPath">clippingPath</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0008</span></tt></span><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="shading"><td><a class="enum-member-name" href="#shading">shading</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0010</span></tt></span><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="inlineImage"><td><a class="enum-member-name" href="#inlineImage">inlineImage</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0020</span></tt></span><div class="enum-attributes"></div></td><td><div></div></td></tr><tr class="enum-member" id="externalObject"><td><a class="enum-member-name" href="#externalObject">externalObject</a><span class="enum-member-value"><tt class="highlighted"><span class="num">0x0040</span></tt></span><div class="enum-attributes"></div></td><td><div></div></td></tr></table><div></div></div>
+		<div id="page-nav"><a class="parent" href="harud.html">harud</a> <a class="parent" href="harud.types.html">types</a> 
+		<span class="type-separator">aliases</span><ul><li><a class="alias" href="harud.types.HPDF_CID.html">HPDF_CID</a></li><li><a class="alias" href="harud.types.HPDF_STATUS.html">HPDF_STATUS</a></li></ul><span class="type-separator">enums</span><ul><li><a class="enum" href="harud.types.ColorSpace.html">ColorSpace</a></li><li><a class="enum" href="harud.types.CompressionMode.html">CompressionMode</a></li><li><a class="enum current" href="harud.types.GMode.html">GMode</a></li><li><a class="enum" href="harud.types.HaruByteType.html">HaruByteType</a></li><li><a class="enum" href="harud.types.HaruEncryptMode.html">HaruEncryptMode</a></li><li><a class="enum" href="harud.types.HaruInfoType.html">HaruInfoType</a></li><li><a class="enum" href="harud.types.HaruLineCap.html">HaruLineCap</a></li><li><a class="enum" href="harud.types.HaruLineJoin.html">HaruLineJoin</a></li><li><a class="enum" href="harud.types.HaruPermission.html">HaruPermission</a></li><li><a class="enum" href="harud.types.HaruTextAlignment.html">HaruTextAlignment</a></li><li><a class="enum" href="harud.types.HaruTextRenderingMode.html">HaruTextRenderingMode</a></li><li><a class="enum" href="harud.types.HaruTransitionStyle.html">HaruTransitionStyle</a></li><li><a class="enum" href="harud.types.HaruWritingMode.html">HaruWritingMode</a></li><li><a class="enum" href="harud.types.PageLayout.html">PageLayout</a></li><li><a class="enum" href="harud.types.PageMode.html">PageMode</a></li></ul><span class="type-separator">structs</span><ul><li><a class="struct" href="harud.types.HaruDate.html">HaruDate</a></li><li><a class="struct" href="harud.types.Point.html">Point</a></li><li><a class="struct" href="harud.types.Rect.html">Rect</a></li><li><a class="struct" href="harud.types.TextWidth.html">TextWidth</a></li><li><a class="struct" href="harud.types.TransMatrix.html">TransMatrix</a></li></ul></div>
+	</div>
+	<div id="page-footer">Page generated by <a href="https://github.com/adamdruppe/adrdox">adrdox</a></div>
+</body>
+</html>
